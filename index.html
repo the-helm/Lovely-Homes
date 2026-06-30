@@ -1,0 +1,2732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovely Homes – Your Home Away From Home | Luxury Apartments & Car Hire Nairobi</title>
+    <meta name="description" content="Experience premium furnished studio and executive apartments in Nairobi. Book luxury short stays, business accommodation, and car hire all in one place." />
+    <link rel="canonical" href="https://lovelyhomes.co.ke/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Lovely Homes – Your Home Away From Home" />
+    <meta property="og:description" content="Premium studio apartments, executive stays, and car hire in Nairobi. Stay comfortably. Travel conveniently." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lovelyhomes.co.ke/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=630&fit=crop" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lovely Homes – Your Home Away From Home" />
+    <meta name="twitter:description" content="Premium apartments and car hire in Nairobi. Stay comfortably. Travel conveniently." />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LodgingBusiness",
+            "name": "Lovely Homes",
+            "description": "Premium furnished studio and executive apartments in Nairobi with car hire services.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nairobi",
+                "addressCountry": "KE"
+            },
+            "telephone": "+254700000000",
+            "priceRange": "$$",
+            "starRating": {
+                "@type": "Rating",
+                "ratingValue": "4.8",
+                "bestRating": "5"
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <style>
+        /* ========== RESET & BASE ========== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --warm-white: #FAF8F4;
+            --gold: #D4AF37;
+            --gold-light: #e8d5a3;
+            --gold-dark: #b8942a;
+            --charcoal: #1F2937;
+            --charcoal-light: #374151;
+            --warm-beige: #f0ebe3;
+            --taupe: #b8a99a;
+            --light-sand: #e8dfd3;
+            --soft-brown: #8b7355;
+            --olive-green: #7a8b6e;
+            --shadow-soft: 0 8px 40px rgba(0, 0, 0, 0.06);
+            --shadow-elegant: 0 20px 60px rgba(0, 0, 0, 0.10);
+            --shadow-dark: 0 30px 80px rgba(0, 0, 0, 0.20);
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --transition: 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --font-heading: 'Playfair Display', serif;
+            --font-subheading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --font-button: 'Manrope', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--warm-white);
+            color: var(--charcoal);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-label {
+            font-family: var(--font-subheading);
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 500;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 600;
+            line-height: 1.15;
+            color: var(--charcoal);
+            margin-bottom: 16px;
+        }
+
+        .section-title .highlight {
+            color: var(--gold);
+        }
+
+        .section-subtitle {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            color: var(--charcoal-light);
+            max-width: 620px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+        .text-center .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 34px;
+            border-radius: 50px;
+            font-family: var(--font-button);
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: #fff;
+            box-shadow: 0 8px 28px rgba(212, 175, 55, 0.35);
+        }
+        .btn-primary:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 14px 40px rgba(212, 175, 55, 0.45);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--charcoal);
+            border: 2px solid var(--charcoal);
+        }
+        .btn-outline:hover {
+            background: var(--charcoal);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .btn-gold-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+        }
+        .btn-gold-outline:hover {
+            background: var(--gold);
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-white {
+            background: #fff;
+            color: var(--charcoal);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+        }
+        .btn-white:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+            box-shadow: 0 8px 28px rgba(37, 211, 102, 0.35);
+        }
+        .btn-whatsapp:hover {
+            background: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 40px rgba(37, 211, 102, 0.45);
+        }
+
+        /* ========== LOADING SCREEN ========== */
+        #loader {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: var(--warm-white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+        #loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .loader-ring {
+            width: 64px;
+            height: 64px;
+            border: 3px solid var(--gold-light);
+            border-top-color: var(--gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        .loader-text {
+            margin-top: 20px;
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            letter-spacing: 6px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ========== CUSTOM CURSOR ========== */
+        .cursor-dot {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.2s, height 0.2s, background 0.2s;
+            mix-blend-mode: difference;
+            display: none;
+        }
+        .cursor-dot.active {
+            width: 40px;
+            height: 40px;
+            background: transparent;
+            border: 2px solid var(--gold);
+            mix-blend-mode: normal;
+        }
+        @media (min-width: 1024px) {
+            .cursor-dot {
+                display: block;
+            }
+        }
+
+        /* ========== NAVIGATION ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            padding: 16px 0;
+            transition: all 0.5s ease;
+            background: transparent;
+        }
+        .navbar.scrolled {
+            background: rgba(250, 248, 244, 0.88);
+            backdrop-filter: blur(20px) saturate(1.2);
+            -webkit-backdrop-filter: blur(20px) saturate(1.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.04);
+            padding: 10px 0;
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: -0.5px;
+            transition: color 0.3s;
+        }
+        .navbar.scrolled .nav-logo {
+            color: var(--charcoal);
+        }
+        .nav-logo span {
+            color: var(--gold);
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            font-family: var(--font-subheading);
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.85);
+            transition: color 0.3s;
+            letter-spacing: 0.3px;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-links a:hover {
+            color: #fff;
+        }
+        .navbar.scrolled .nav-links a {
+            color: var(--charcoal-light);
+        }
+        .navbar.scrolled .nav-links a:hover {
+            color: var(--charcoal);
+        }
+        .nav-links .btn-nav {
+            padding: 10px 26px;
+            border-radius: 50px;
+            background: var(--gold);
+            color: #fff !important;
+            font-weight: 600;
+            font-size: 0.8rem;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+            transition: all 0.3s;
+        }
+        .nav-links .btn-nav:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.4);
+        }
+        .nav-links .btn-nav::after {
+            display: none;
+        }
+        .nav-hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+            z-index: 1000;
+        }
+        .nav-hamburger span {
+            display: block;
+            width: 28px;
+            height: 2.5px;
+            background: #fff;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        .navbar.scrolled .nav-hamburger span {
+            background: var(--charcoal);
+        }
+        .nav-hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .nav-hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .nav-hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        @media (max-width: 1024px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 380px;
+                height: 100vh;
+                background: rgba(31, 41, 55, 0.97);
+                backdrop-filter: blur(30px);
+                flex-direction: column;
+                justify-content: center;
+                padding: 40px 32px;
+                gap: 20px;
+                transition: right 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                box-shadow: -20px 0 60px rgba(0, 0, 0, 0.2);
+            }
+            .nav-links.open {
+                right: 0;
+            }
+            .nav-links a {
+                color: rgba(255, 255, 255, 0.9) !important;
+                font-size: 1.1rem;
+            }
+            .nav-links a::after {
+                background: var(--gold);
+            }
+            .nav-links .btn-nav {
+                background: var(--gold);
+                color: #fff !important;
+                align-self: flex-start;
+            }
+            .nav-hamburger {
+                display: flex;
+            }
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            min-height: 700px;
+            overflow: hidden;
+            background: var(--charcoal);
+        }
+        .hero-swiper {
+            width: 100%;
+            height: 100%;
+        }
+        .hero-swiper .swiper-slide {
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-swiper .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1);
+            transition: transform 8s ease;
+        }
+        .hero-swiper .swiper-slide-active img {
+            transform: scale(1.08);
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.55) 60%, rgba(0, 0, 0, 0.7) 100%);
+            z-index: 2;
+        }
+        .hero-content {
+            position: absolute;
+            bottom: 12%;
+            left: 0;
+            right: 0;
+            z-index: 3;
+            padding: 0 24px;
+            max-width: 820px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        .hero-content .tag {
+            font-family: var(--font-subheading);
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 500;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.8rem, 7vw, 5.5rem);
+            font-weight: 600;
+            color: #fff;
+            line-height: 1.05;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+        .hero-content h1 .gold {
+            color: var(--gold);
+        }
+        .hero-content p {
+            font-family: var(--font-body);
+            font-size: clamp(1rem, 1.3vw, 1.2rem);
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 520px;
+            line-height: 1.8;
+            font-weight: 300;
+            margin-bottom: 28px;
+        }
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .hero-buttons .btn {
+            padding: 14px 34px;
+            font-size: 0.9rem;
+        }
+        .hero-scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            animation: bounceDown 2s infinite;
+        }
+        .hero-scroll-indicator i {
+            font-size: 1.2rem;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(8px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                bottom: 8%;
+                padding: 0 20px;
+            }
+            .hero-content h1 {
+                font-size: 2.4rem;
+            }
+            .hero-scroll-indicator {
+                display: none;
+            }
+        }
+
+        /* ========== FLOATING BOOKING WIDGET ========== */
+        .floating-booking {
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            width: 90%;
+            max-width: 1000px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(24px) saturate(1.4);
+            -webkit-backdrop-filter: blur(24px) saturate(1.4);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-elegant);
+            padding: 28px 32px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.4s ease;
+        }
+        .floating-booking:hover {
+            box-shadow: var(--shadow-dark);
+        }
+        .booking-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            background: var(--warm-beige);
+            padding: 4px;
+            border-radius: 50px;
+            width: fit-content;
+        }
+        .booking-tab {
+            padding: 10px 28px;
+            border-radius: 50px;
+            border: none;
+            background: transparent;
+            font-family: var(--font-button);
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: var(--charcoal-light);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .booking-tab.active {
+            background: #fff;
+            color: var(--charcoal);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+        }
+        .booking-tab i {
+            margin-right: 8px;
+        }
+        .booking-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr auto;
+            gap: 14px;
+            align-items: end;
+        }
+        .booking-form .field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .booking-form .field label {
+            font-family: var(--font-subheading);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--taupe);
+            font-weight: 500;
+        }
+        .booking-form .field input,
+        .booking-form .field select {
+            padding: 12px 16px;
+            border: 1.5px solid #e8e2d8;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            background: #fff;
+            transition: border 0.3s;
+            width: 100%;
+            color: var(--charcoal);
+        }
+        .booking-form .field input:focus,
+        .booking-form .field select:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        .booking-form .btn {
+            padding: 12px 32px;
+            white-space: nowrap;
+            height: 48px;
+        }
+        .booking-car-hire {
+            display: none;
+        }
+        .booking-car-hire.active {
+            display: grid;
+        }
+        .booking-apartments {
+            display: grid;
+        }
+        .booking-apartments.hidden {
+            display: none;
+        }
+
+        @media (max-width: 900px) {
+            .floating-booking {
+                bottom: -30px;
+                padding: 20px;
+                width: 95%;
+            }
+            .booking-form {
+                grid-template-columns: 1fr 1fr;
+            }
+            .booking-form .btn {
+                grid-column: span 2;
+            }
+        }
+        @media (max-width: 600px) {
+            .floating-booking {
+                bottom: -20px;
+                padding: 16px;
+                border-radius: var(--radius-md);
+            }
+            .booking-tabs {
+                width: 100%;
+            }
+            .booking-tab {
+                flex: 1;
+                text-align: center;
+                padding: 8px 12px;
+                font-size: 0.75rem;
+            }
+            .booking-form {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .booking-form .btn {
+                grid-column: span 1;
+            }
+        }
+
+        /* ========== WELCOME SECTION ========== */
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .welcome-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-elegant);
+            position: relative;
+        }
+        .welcome-image img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .welcome-image:hover img {
+            transform: scale(1.03);
+        }
+        .welcome-image .badge {
+            position: absolute;
+            bottom: 24px;
+            left: 24px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+            padding: 14px 24px;
+            border-radius: 50px;
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            color: var(--charcoal);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+        .welcome-text .section-title {
+            margin-bottom: 20px;
+        }
+        .welcome-text p {
+            color: var(--charcoal-light);
+            line-height: 1.9;
+            font-weight: 300;
+            margin-bottom: 16px;
+        }
+        .welcome-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 28px;
+        }
+        .welcome-stats .stat {
+            text-align: center;
+        }
+        .welcome-stats .stat h4 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--gold);
+        }
+        .welcome-stats .stat p {
+            font-size: 0.8rem;
+            color: var(--taupe);
+            margin: 0;
+            font-weight: 400;
+        }
+
+        @media (max-width: 900px) {
+            .welcome-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .welcome-image img {
+                height: 320px;
+            }
+            .welcome-stats {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* ========== AMENITIES ========== */
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        .amenity-card {
+            background: #fff;
+            padding: 28px 16px;
+            border-radius: var(--radius-md);
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: all var(--transition);
+            cursor: default;
+            border: 1px solid transparent;
+        }
+        .amenity-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-elegant);
+            border-color: var(--gold-light);
+        }
+        .amenity-card .icon {
+            font-size: 2.2rem;
+            color: var(--gold);
+            margin-bottom: 12px;
+            display: block;
+        }
+        .amenity-card h4 {
+            font-family: var(--font-subheading);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .amenity-card p {
+            font-size: 0.75rem;
+            color: var(--taupe);
+            margin-top: 4px;
+        }
+
+        /* ========== APARTMENT SHOWCASE ========== */
+        .apartment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+        .apartment-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all var(--transition);
+            position: relative;
+        }
+        .apartment-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-elegant);
+        }
+        .apartment-card .image-slider {
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+        }
+        .apartment-card .image-slider .swiper-slide img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+        .apartment-card .image-slider .swiper-button-next,
+        .apartment-card .image-slider .swiper-button-prev {
+            width: 32px;
+            height: 32px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border-radius: 50%;
+            color: var(--charcoal);
+            font-size: 0.6rem;
+        }
+        .apartment-card .image-slider .swiper-button-next::after,
+        .apartment-card .image-slider .swiper-button-prev::after {
+            font-size: 0.7rem;
+        }
+        .apartment-card .fav-btn {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            z-index: 5;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            border: none;
+            font-size: 1.1rem;
+            color: var(--charcoal-light);
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .apartment-card .fav-btn:hover {
+            background: #fff;
+            color: #e74c3c;
+            transform: scale(1.1);
+        }
+        .apartment-card .fav-btn.liked {
+            color: #e74c3c;
+        }
+        .apartment-card .card-body {
+            padding: 24px 26px 26px;
+        }
+        .apartment-card .card-body .name {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .apartment-card .card-body .rating {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+        .apartment-card .card-body .rating span {
+            color: var(--charcoal-light);
+        }
+        .apartment-card .card-body .price {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--gold);
+            font-weight: 600;
+        }
+        .apartment-card .card-body .price small {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: var(--taupe);
+            font-weight: 400;
+        }
+        .apartment-card .card-body .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 14px 0 18px;
+            font-size: 0.8rem;
+            color: var(--charcoal-light);
+        }
+        .apartment-card .card-body .features i {
+            color: var(--gold);
+            margin-right: 4px;
+        }
+        .apartment-card .card-body .card-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .apartment-card .card-body .card-actions .btn {
+            flex: 1;
+            justify-content: center;
+            padding: 10px 16px;
+            font-size: 0.8rem;
+            min-width: 100px;
+        }
+
+        @media (max-width: 600px) {
+            .apartment-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ========== CAR HIRE ========== */
+        .car-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+            margin-top: 40px;
+        }
+        .car-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all var(--transition);
+        }
+        .car-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-elegant);
+        }
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .car-card .car-body {
+            padding: 20px 24px 24px;
+        }
+        .car-card .car-body h4 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        .car-card .car-body .price {
+            font-size: 1.2rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin: 4px 0 8px;
+        }
+        .car-card .car-body .price small {
+            font-size: 0.75rem;
+            color: var(--taupe);
+            font-weight: 400;
+        }
+        .car-card .car-body .specs {
+            display: flex;
+            gap: 14px;
+            font-size: 0.8rem;
+            color: var(--charcoal-light);
+            margin: 10px 0 16px;
+            flex-wrap: wrap;
+        }
+        .car-card .car-body .specs i {
+            color: var(--gold);
+            margin-right: 4px;
+        }
+        .car-card .car-body .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ========== BUNDLE PACKAGES ========== */
+        .bundle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 28px;
+            margin-top: 40px;
+        }
+        .bundle-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            padding: 32px 24px;
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            transition: all var(--transition);
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        .bundle-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+        .bundle-card:hover::before {
+            transform: scaleX(1);
+        }
+        .bundle-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-elegant);
+            border-color: var(--gold-light);
+        }
+        .bundle-card .bundle-icon {
+            font-size: 2.8rem;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .bundle-card h4 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+        }
+        .bundle-card .bundle-desc {
+            font-size: 0.85rem;
+            color: var(--charcoal-light);
+            margin: 8px 0 16px;
+        }
+        .bundle-card .bundle-price {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* ========== WHY GUESTS LOVE US ========== */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .why-grid .image-side img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-elegant);
+        }
+        .why-grid .content-side .check-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+        .why-grid .content-side .check-item i {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+        .why-grid .content-side .check-item h4 {
+            font-family: var(--font-subheading);
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .why-grid .content-side .check-item p {
+            font-size: 0.9rem;
+            color: var(--charcoal-light);
+            font-weight: 300;
+        }
+
+        @media (max-width: 900px) {
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .why-grid .image-side img {
+                height: 300px;
+            }
+        }
+
+        /* ========== REVIEWS ========== */
+        .reviews-swiper {
+            margin-top: 40px;
+            padding-bottom: 20px;
+        }
+        .review-card {
+            background: #fff;
+            padding: 32px 28px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s;
+            height: 100%;
+        }
+        .review-card:hover {
+            box-shadow: var(--shadow-elegant);
+        }
+        .review-card .stars {
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        .review-card blockquote {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-style: italic;
+            line-height: 1.7;
+            color: var(--charcoal);
+        }
+        .review-card .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-top: 16px;
+        }
+        .review-card .reviewer img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .review-card .reviewer .info h4 {
+            font-family: var(--font-subheading);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .review-card .reviewer .info p {
+            font-size: 0.75rem;
+            color: var(--taupe);
+        }
+        .review-card .reviewer .info .verified {
+            color: var(--gold);
+            font-size: 0.7rem;
+        }
+
+        /* ========== GALLERY ========== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 240px;
+            gap: 16px;
+            margin-top: 40px;
+        }
+        .gallery-grid .gallery-item {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+        .gallery-grid .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .gallery-grid .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+        .gallery-grid .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .gallery-grid .gallery-item:nth-child(2) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .gallery-grid .gallery-item:nth-child(3) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .gallery-grid .gallery-item:nth-child(4) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .gallery-grid .gallery-item:nth-child(5) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .gallery-grid .gallery-item:nth-child(6) {
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+        .gallery-grid .gallery-item .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transition: opacity 0.4s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 2rem;
+        }
+        .gallery-grid .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-auto-rows: 180px;
+            }
+            .gallery-grid .gallery-item:nth-child(1) {
+                grid-column: span 2;
+                grid-row: span 2;
+            }
+            .gallery-grid .gallery-item:nth-child(2),
+            .gallery-grid .gallery-item:nth-child(3),
+            .gallery-grid .gallery-item:nth-child(4),
+            .gallery-grid .gallery-item:nth-child(5) {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+            .gallery-grid .gallery-item:nth-child(6) {
+                grid-column: span 2;
+                grid-row: span 1;
+            }
+        }
+
+        /* ========== VIDEO TOUR ========== */
+        .video-tour {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-elegant);
+            margin-top: 40px;
+            aspect-ratio: 16/9;
+            background: var(--charcoal);
+        }
+        .video-tour video,
+        .video-tour iframe {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: none;
+        }
+        .video-tour .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            border: none;
+            font-size: 2rem;
+            color: var(--gold);
+            cursor: pointer;
+            transition: all 0.4s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+        .video-tour .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: #fff;
+        }
+
+        /* ========== TIKTOK ========== */
+        .tiktok-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .tiktok-card {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            aspect-ratio: 9/16;
+            background: var(--charcoal);
+            position: relative;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s;
+        }
+        .tiktok-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-elegant);
+        }
+        .tiktok-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .tiktok-card .tiktok-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px 16px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: #fff;
+        }
+        .tiktok-card .tiktok-overlay .tiktok-icon {
+            color: #fff;
+            font-size: 1.2rem;
+        }
+
+        /* ========== ATTRACTIONS ========== */
+        .attractions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .attraction-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .attraction-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-elegant);
+        }
+        .attraction-card .icon {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+        .attraction-card h4 {
+            font-family: var(--font-subheading);
+            font-size: 0.95rem;
+        }
+        .attraction-card p {
+            font-size: 0.8rem;
+            color: var(--taupe);
+        }
+
+        /* ========== FAQ ========== */
+        .faq-list {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        .faq-item {
+            background: #fff;
+            border-radius: var(--radius-md);
+            margin-bottom: 12px;
+            box-shadow: var(--shadow-soft);
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-elegant);
+        }
+        .faq-item .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: var(--font-subheading);
+            font-weight: 500;
+            font-size: 1rem;
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            color: var(--charcoal);
+            gap: 16px;
+        }
+        .faq-item .faq-question i {
+            color: var(--gold);
+            transition: transform 0.4s;
+            flex-shrink: 0;
+        }
+        .faq-item .faq-question i.open {
+            transform: rotate(180deg);
+        }
+        .faq-item .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, padding 0.3s ease;
+            padding: 0 24px;
+            color: var(--charcoal-light);
+            font-weight: 300;
+        }
+        .faq-item .faq-answer.open {
+            max-height: 300px;
+            padding: 0 24px 20px;
+        }
+
+        /* ========== CONTACT ========== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 40px;
+        }
+        .contact-info .info-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+        .contact-info .info-item i {
+            font-size: 1.4rem;
+            color: var(--gold);
+            width: 32px;
+            margin-top: 4px;
+        }
+        .contact-info .info-item h4 {
+            font-family: var(--font-subheading);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .contact-info .info-item p {
+            color: var(--charcoal-light);
+            font-weight: 300;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1.5px solid #e8e2d8;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            background: #fff;
+            transition: border 0.3s;
+            margin-bottom: 14px;
+            color: var(--charcoal);
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        .contact-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+        .contact-form .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: var(--charcoal);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 0 30px;
+            margin-top: 40px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 48px;
+            margin-bottom: 40px;
+        }
+        .footer .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: #fff;
+            font-weight: 600;
+        }
+        .footer .logo span {
+            color: var(--gold);
+        }
+        .footer p {
+            font-weight: 300;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            margin: 12px 0 16px;
+        }
+        .footer .socials {
+            display: flex;
+            gap: 14px;
+        }
+        .footer .socials a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+        .footer .socials a:hover {
+            background: var(--gold);
+            transform: translateY(-3px);
+        }
+        .footer h4 {
+            font-family: var(--font-subheading);
+            font-size: 0.9rem;
+            color: #fff;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+        .footer ul {
+            list-style: none;
+        }
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+        .footer ul li a {
+            font-size: 0.85rem;
+            font-weight: 300;
+            transition: color 0.3s;
+        }
+        .footer ul li a:hover {
+            color: var(--gold);
+        }
+        .footer .newsletter input {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.04);
+            color: #fff;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+        .footer .newsletter input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        .footer .newsletter input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        .footer .newsletter .btn {
+            width: 100%;
+            justify-content: center;
+            padding: 12px;
+            font-size: 0.85rem;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .footer-bottom .design-credit {
+            color: var(--gold);
+        }
+
+        @media (max-width: 900px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+        }
+        @media (max-width: 600px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* ========== FLOATING FAB ========== */
+        .fab {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 998;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 12px;
+        }
+        .fab .fab-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: none;
+            background: var(--gold);
+            color: #fff;
+            font-size: 1.4rem;
+            box-shadow: 0 8px 28px rgba(212, 175, 55, 0.4);
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .fab .fab-btn:hover {
+            transform: scale(1.06);
+            box-shadow: 0 12px 36px rgba(212, 175, 55, 0.5);
+        }
+        .fab .fab-btn .badge {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #e74c3c;
+            font-size: 0.6rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 600;
+        }
+        .fab .fab-options {
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .fab .fab-options.open {
+            display: flex;
+        }
+        .fab .fab-options a {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: none;
+            background: #fff;
+            box-shadow: var(--shadow-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--charcoal);
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .fab .fab-options a:hover {
+            transform: scale(1.08);
+            box-shadow: var(--shadow-elegant);
+        }
+        .fab .fab-options a.whatsapp {
+            color: #25D366;
+        }
+        .fab .fab-options a.call {
+            color: #2e7daf;
+        }
+        .fab .fab-options a.directions {
+            color: #34a853;
+        }
+        .fab .fab-options a.book {
+            color: var(--gold);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .floating-booking {
+                bottom: -10px;
+                padding: 16px;
+            }
+            .welcome-stats {
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 12px;
+            }
+            .welcome-stats .stat h4 {
+                font-size: 1.4rem;
+            }
+            .amenities-grid {
+                grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            }
+            .apartment-grid {
+                grid-template-columns: 1fr;
+            }
+            .bundle-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .reviews-swiper .swiper-slide {
+                width: 100%;
+            }
+            .fab {
+                bottom: 16px;
+                right: 16px;
+            }
+            .fab .fab-btn {
+                width: 48px;
+                height: 48px;
+                font-size: 1.2rem;
+            }
+            .fab .fab-options a {
+                width: 42px;
+                height: 42px;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .bundle-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            .hero-buttons .btn {
+                padding: 10px 20px;
+                font-size: 0.8rem;
+            }
+            .apartment-card .card-body {
+                padding: 18px 18px 20px;
+            }
+        }
+
+        /* ========== UTILITY ========== */
+        .bg-warm {
+            background: var(--warm-beige);
+        }
+        .bg-white {
+            background: #fff;
+        }
+        .mt-20 {
+            margin-top: 20px;
+        }
+        .mt-40 {
+            margin-top: 40px;
+        }
+        .gap-8 {
+            gap: 8px;
+        }
+        .flex-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--warm-white);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gold-dark);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== LOADER ===== -->
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Lovely Homes</div>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">Lovely<span>Homes</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#apartments">Apartments</a></li>
+                <li><a href="#car-hire">Car Hire</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking" class="btn-nav">Book Now</a></li>
+            </ul>
+            <div class="nav-hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="swiper hero-swiper" id="heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1600&h=900&fit=crop" alt="Luxury studio apartment interior" loading="lazy" />
+                    <div class="hero-overlay"></div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&h=900&fit=crop" alt="Modern bedroom with warm lighting" loading="lazy" />
+                    <div class="hero-overlay"></div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1536376072262-0b31df6a1b70?w=1600&h=900&fit=crop" alt="Elegant living room with natural light" loading="lazy" />
+                    <div class="hero-overlay"></div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=1600&h=900&fit=crop" alt="Modern kitchenette with luxury decor" loading="lazy" />
+                    <div class="hero-overlay"></div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1600&h=900&fit=crop" alt="Spa-like bathroom with warm tones" loading="lazy" />
+                    <div class="hero-overlay"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="tag">✦ Luxury Stays in Nairobi</span>
+            <h1>Your <span class="gold">Home</span> Away From Home</h1>
+            <p>Premium furnished studio &amp; executive apartments in Nairobi offering exceptional comfort, convenience, and unforgettable stays for business and leisure travelers.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Your Stay</a>
+                <a href="#apartments" class="btn btn-white">Explore Apartments</a>
+                <a href="#video-tour" class="btn btn-gold-outline"><i class="fas fa-play"></i> Watch Tour</a>
+                <a href="https://wa.me/254700000000" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+
+        <!-- ===== FLOATING BOOKING WIDGET ===== -->
+        <div class="floating-booking" id="booking">
+            <div class="booking-tabs">
+                <button class="booking-tab active" data-tab="apartments"><i class="fas fa-home"></i> Apartments</button>
+                <button class="booking-tab" data-tab="car"><i class="fas fa-car"></i> Car Hire</button>
+            </div>
+
+            <!-- Apartments Form -->
+            <div class="booking-apartments" id="bookingApartments">
+                <form class="booking-form" onsubmit="event.preventDefault(); alert('Checking availability…');">
+                    <div class="field">
+                        <label><i class="far fa-calendar-alt"></i> Check-in</label>
+                        <input type="date" value="2026-07-01" />
+                    </div>
+                    <div class="field">
+                        <label><i class="far fa-calendar-alt"></i> Check-out</label>
+                        <input type="date" value="2026-07-05" />
+                    </div>
+                    <div class="field">
+                        <label><i class="fas fa-user"></i> Guests</label>
+                        <select>
+                            <option>1 Guest</option>
+                            <option selected>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Search Availability</button>
+                </form>
+            </div>
+
+            <!-- Car Hire Form -->
+            <div class="booking-car-hire" id="bookingCarHire">
+                <form class="booking-form" onsubmit="event.preventDefault(); alert('Searching vehicles…');">
+                    <div class="field">
+                        <label><i class="far fa-calendar-alt"></i> Pickup Date</label>
+                        <input type="date" value="2026-07-01" />
+                    </div>
+                    <div class="field">
+                        <label><i class="far fa-calendar-alt"></i> Return Date</label>
+                        <input type="date" value="2026-07-05" />
+                    </div>
+                    <div class="field">
+                        <label><i class="fas fa-tag"></i> Vehicle Category</label>
+                        <select>
+                            <option>SUV</option>
+                            <option selected>Sedan</option>
+                            <option>Economy</option>
+                            <option>Luxury</option>
+                            <option>Executive</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Search Vehicles</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WELCOME / ABOUT ===== -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="welcome-grid">
+                <div class="welcome-image" data-aos="fade-right" data-aos-duration="800">
+                    <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&h=600&fit=crop" alt="Lovely Homes apartment interior" loading="lazy" />
+                    <div class="badge">✦ 4.8 ★ Guest Rated</div>
+                </div>
+                <div class="welcome-text" data-aos="fade-left" data-aos-duration="800">
+                    <span class="section-label">About Lovely Homes</span>
+                    <h2 class="section-title">Comfort Designed For <span class="highlight">Every Stay</span></h2>
+                    <p>
+                        Lovely Homes is Nairobi's premier destination for luxury serviced apartments and premium car hire.
+                        We believe that where you stay should feel like home — warm, elegant, and effortlessly comfortable.
+                    </p>
+                    <p>
+                        From beautifully furnished studios to executive apartments, every space is thoughtfully designed
+                        with Scandinavian-Japandi aesthetics, natural light, and premium amenities. Whether you're here
+                        for business, a weekend escape, or a long-term stay, we make sure you travel conveniently and
+                        stay beautifully.
+                    </p>
+                    <div class="welcome-stats">
+                        <div class="stat">
+                            <h4>150+</h4>
+                            <p>Happy Guests</p>
+                        </div>
+                        <div class="stat">
+                            <h4>4.8 ★</h4>
+                            <p>Average Rating</p>
+                        </div>
+                        <div class="stat">
+                            <h4>12</h4>
+                            <p>Luxury Suites</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== AMENITIES ===== -->
+    <section class="section-padding bg-warm" id="amenities">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Amenities</span>
+                <h2 class="section-title">Everything You <span class="highlight">Need</span></h2>
+                <p class="section-subtitle">Thoughtfully curated comforts for a seamless, luxurious stay.</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="0"><span class="icon"><i class="fas fa-wifi"></i></span><h4>Fast WiFi</h4><p>High-speed internet</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="50"><span class="icon"><i class="fas fa-tv"></i></span><h4>Netflix</h4><p>Premium streaming</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="100"><span class="icon"><i class="fas fa-utensils"></i></span><h4>Fully Equipped Kitchen</h4><p>Cook with ease</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="150"><span class="icon"><i class="fas fa-parking"></i></span><h4>Free Parking</h4><p>Secure &amp; convenient</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="200"><span class="icon"><i class="fas fa-laptop"></i></span><h4>Workspace</h4><p>Ergonomic setup</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="250"><span class="icon"><i class="fas fa-door-open"></i></span><h4>Self Check-In</h4><p>Arrive anytime</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="300"><span class="icon"><i class="fas fa-shield-alt"></i></span><h4>24/7 Security</h4><p>Peace of mind</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="350"><span class="icon"><i class="fas fa-broom"></i></span><h4>Daily Housekeeping</h4><p>Fresh &amp; tidy</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="400"><span class="icon"><i class="fas fa-shower"></i></span><h4>Hot Shower</h4><p>Relax &amp; unwind</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="450"><span class="icon"><i class="fas fa-water"></i></span><h4>Reliable Water</h4><p>Consistent supply</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="500"><span class="icon"><i class="fas fa-bolt"></i></span><h4>Backup Power</h4><p>Never be offline</p></div>
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="550"><span class="icon"><i class="fas fa-map-pin"></i></span><h4>Prime Location</h4><p>Nairobi's best</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APARTMENT SHOWCASE ===== -->
+    <section class="section-padding" id="apartments">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Accommodation</span>
+                <h2 class="section-title">Luxury <span class="highlight">Apartments</span></h2>
+                <p class="section-subtitle">Beautifully furnished spaces designed for comfort, style, and unforgettable stays.</p>
+            </div>
+            <div class="apartment-grid" id="apartmentGrid">
+                <!-- Cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CAR HIRE ===== -->
+    <section class="section-padding bg-warm" id="car-hire">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Car Hire</span>
+                <h2 class="section-title">Explore Nairobi In <span class="highlight">Comfort</span></h2>
+                <p class="section-subtitle">Reliable vehicles to complement your stay. Book your ride with ease.</p>
+            </div>
+            <div class="car-grid" id="carGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BUNDLE PACKAGES ===== -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Bundle &amp; Save</span>
+                <h2 class="section-title">Curated <span class="highlight">Packages</span></h2>
+                <p class="section-subtitle">Combine your stay with a vehicle for the ultimate convenience.</p>
+            </div>
+            <div class="bundle-grid">
+                <div class="bundle-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="bundle-icon"><i class="fas fa-briefcase"></i></div>
+                    <h4>Business Traveller</h4>
+                    <p class="bundle-desc">Studio + Airport Pickup (Sedan)</p>
+                    <div class="bundle-price">$180 <small>/night</small></div>
+                </div>
+                <div class="bundle-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bundle-icon"><i class="fas fa-umbrella-beach"></i></div>
+                    <h4>Weekend Escape</h4>
+                    <p class="bundle-desc">Studio + SUV for 2 days</p>
+                    <div class="bundle-price">$240 <small>/night</small></div>
+                </div>
+                <div class="bundle-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bundle-icon"><i class="fas fa-users"></i></div>
+                    <h4>Family Holiday</h4>
+                    <p class="bundle-desc">Apartment + 7-Seater</p>
+                    <div class="bundle-price">$320 <small>/night</small></div>
+                </div>
+                <div class="bundle-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bundle-icon"><i class="fas fa-crown"></i></div>
+                    <h4>Corporate Stay</h4>
+                    <p class="bundle-desc">Executive Apartment + Chauffeur</p>
+                    <div class="bundle-price">$450 <small>/night</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY GUESTS LOVE US ===== -->
+    <section class="section-padding bg-warm" id="why-us">
+        <div class="container">
+            <div class="why-grid">
+                <div class="image-side" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop" alt="Happy guest at Lovely Homes" loading="lazy" />
+                </div>
+                <div class="content-side" data-aos="fade-left">
+                    <span class="section-label">Why Guests Love Us</span>
+                    <h2 class="section-title">Designed With <span class="highlight">You</span> In Mind</h2>
+                    <div class="check-item"><i class="fas fa-check-circle"></i><div><h4>Home-like Comfort</h4><p>Every apartment feels warm, inviting, and thoughtfully curated.</p></div></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i><div><h4>Seamless Booking</h4><p>Book your stay and car hire in one place — no hassle.</p></div></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i><div><h4>Prime Nairobi Locations</h4><p>Close to business hubs, restaurants, and attractions.</p></div></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i><div><h4>Dedicated Support</h4><p>24/7 guest support and concierge services.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section-padding" id="reviews">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Guest Reviews</span>
+                <h2 class="section-title">What Our <span class="highlight">Guests</span> Say</h2>
+                <p class="section-subtitle">Rated 4.8 stars by guests who've experienced Lovely Homes.</p>
+            </div>
+            <div class="swiper reviews-swiper" id="reviewsSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <blockquote>"Absolutely stunning! The apartment was beautifully designed, spotless, and felt like a luxury retreat. The car hire made exploring Nairobi so easy."</blockquote>
+                            <div class="reviewer">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Guest" />
+                                <div class="info"><h4>James M.</h4><p>Business Traveler <span class="verified">✓ Verified</span></p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <blockquote>"The perfect home away from home. We stayed for a week and loved every moment. The interiors are magazine-worthy and the team was incredibly helpful."</blockquote>
+                            <div class="reviewer">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Guest" />
+                                <div class="info"><h4>Sarah K.</h4><p>Holiday Maker <span class="verified">✓ Verified</span></p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <blockquote>"I've stayed at many serviced apartments in Nairobi, but Lovely Homes is in a class of its own. The attention to detail, the warmth, the convenience — unmatched."</blockquote>
+                            <div class="reviewer">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Guest" />
+                                <div class="info"><h4>David O.</h4><p>Corporate Client <span class="verified">✓ Verified</span></p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <blockquote>"The car hire service was flawless. We booked an SUV for a road trip and it was in immaculate condition. Highly recommend the bundle packages!"</blockquote>
+                            <div class="reviewer">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Guest" />
+                                <div class="info"><h4>Grace W.</h4><p>Family Traveler <span class="verified">✓ Verified</span></p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section-padding bg-warm" id="gallery">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">A Glimpse Inside <span class="highlight">Lovely Homes</span></h2>
+                <p class="section-subtitle">Step into spaces designed for beauty, comfort, and inspiration.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=500&fit=crop" alt="Living room" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="50"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop" alt="Bedroom" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&h=300&fit=crop" alt="Kitchen" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="150"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop" alt="Bathroom" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1536376072262-0b31df6a1b70?w=400&h=300&fit=crop" alt="Living room 2" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="250"><img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=600&h=250&fit=crop" alt="Workspace" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VIDEO TOUR ===== -->
+    <section class="section-padding" id="video-tour">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Video Tour</span>
+                <h2 class="section-title">Experience <span class="highlight">Lovely Homes</span></h2>
+                <p class="section-subtitle">Take a cinematic walkthrough of our luxury apartments.</p>
+            </div>
+            <div class="video-tour" data-aos="zoom-in">
+                <iframe src="https://www.youtube.com/embed/9Y8iE2rK0QI?autoplay=0&rel=0" allowfullscreen loading="lazy" title="Lovely Homes Video Tour"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TIKTOK INTEGRATION ===== -->
+    <section class="section-padding bg-warm" id="tiktok">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">TikTok</span>
+                <h2 class="section-title">Follow <span class="highlight">@LovelyHomes</span></h2>
+                <p class="section-subtitle">Watch room tours, design inspiration, and guest experiences.</p>
+            </div>
+            <div class="tiktok-grid">
+                <div class="tiktok-card" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=600&fit=crop" alt="TikTok video" loading="lazy" /><div class="tiktok-overlay"><i class="fab fa-tiktok tiktok-icon"></i> Room Tour</div></div>
+                <div class="tiktok-card" data-aos="fade-up" data-aos-delay="50"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=600&fit=crop" alt="TikTok video" loading="lazy" /><div class="tiktok-overlay"><i class="fab fa-tiktok tiktok-icon"></i> Design Details</div></div>
+                <div class="tiktok-card" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1536376072262-0b31df6a1b70?w=400&h=600&fit=crop" alt="TikTok video" loading="lazy" /><div class="tiktok-overlay"><i class="fab fa-tiktok tiktok-icon"></i> Guest Stay</div></div>
+                <div class="tiktok-card" data-aos="fade-up" data-aos-delay="150"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&h=600&fit=crop" alt="TikTok video" loading="lazy" /><div class="tiktok-overlay"><i class="fab fa-tiktok tiktok-icon"></i> Car Hire</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ATTRACTIONS ===== -->
+    <section class="section-padding" id="attractions">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Nearby</span>
+                <h2 class="section-title">Explore <span class="highlight">Nairobi</span></h2>
+                <p class="section-subtitle">Conveniently located close to everything that matters.</p>
+            </div>
+            <div class="attractions-grid">
+                <div class="attraction-card" data-aos="fade-up"><div class="icon"><i class="fas fa-plane-departure"></i></div><h4>Airport</h4><p>20 min drive</p></div>
+                <div class="attraction-card" data-aos="fade-up" data-aos-delay="50"><div class="icon"><i class="fas fa-city"></i></div><h4>CBD</h4><p>10 min drive</p></div>
+                <div class="attraction-card" data-aos="fade-up" data-aos-delay="100"><div class="icon"><i class="fas fa-utensils"></i></div><h4>Restaurants</h4><p>5 min walk</p></div>
+                <div class="attraction-card" data-aos="fade-up" data-aos-delay="150"><div class="icon"><i class="fas fa-shopping-bag"></i></div><h4>Shopping Malls</h4><p>8 min drive</p></div>
+                <div class="attraction-card" data-aos="fade-up" data-aos-delay="200"><div class="icon"><i class="fas fa-hospital"></i></div><h4>Hospitals</h4><p>12 min drive</p></div>
+                <div class="attraction-card" data-aos="fade-up" data-aos-delay="250"><div class="icon"><i class="fas fa-building"></i></div><h4>Business Districts</h4><p>5 min drive</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section-padding bg-warm" id="faq">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about staying with Lovely Homes.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-aos="fade-up"><button class="faq-question">What is the check-in and check-out time? <i class="fas fa-chevron-down"></i></button><div class="faq-answer">Check-in is from 2 PM and check-out is by 11 AM. Early check-in and late check-out can be arranged upon request.</div></div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="50"><button class="faq-question">Do you offer airport transfers? <i class="fas fa-chevron-down"></i></button><div class="faq-answer">Yes, we provide airport transfer services with our premium car hire fleet. You can book this during the reservation process.</div></div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100"><button class="faq-question">Are the apartments suitable for long stays? <i class="fas fa-chevron-down"></i></button><div class="faq-answer">Absolutely! Our apartments are designed for both short and long stays, with fully equipped kitchens, workspaces, and weekly housekeeping.</div></div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="150"><button class="faq-question">Can I book a car separately from the apartment? <i class="fas fa-chevron-down"></i></button><div class="faq-answer">Yes, you can book car hire independently or as part of a bundle package. We offer flexibility to suit your travel needs.</div></div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200"><button class="faq-question">Is there parking available? <i class="fas fa-chevron-down"></i></button><div class="faq-answer">Yes, we offer secure, free on-site parking for all guests. Additional parking is also available upon request.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">We'd love to hear from you. Reach out for bookings, inquiries, or assistance.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><h4>Location</h4><p>Nairobi, Kenya</p></div></div>
+                    <div class="info-item"><i class="fas fa-phone-alt"></i><div><h4>Phone</h4><p><a href="tel:+254700000000">+254 700 000 000</a></p></div></div>
+                    <div class="info-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p><a href="mailto:info@lovelyhomes.co.ke">info@lovelyhomes.co.ke</a></p></div></div>
+                    <div class="info-item"><i class="fab fa-whatsapp"></i><div><h4>WhatsApp</h4><p><a href="https://wa.me/254700000000">+254 700 000 000</a></p></div></div>
+                    <div class="info-item"><i class="far fa-clock"></i><div><h4>Business Hours</h4><p>Mon – Sun, 8:00 AM – 10:00 PM</p></div></div>
+                    <div style="margin-top:12px;"><a href="https://maps.google.com" target="_blank" class="btn btn-outline"><i class="fas fa-directions"></i> Get Directions</a></div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form onsubmit="event.preventDefault(); alert('Thank you! We\'ll get back to you shortly.');">
+                        <input type="text" placeholder="Full Name" required />
+                        <input type="email" placeholder="Email Address" required />
+                        <input type="tel" placeholder="Phone Number" />
+                        <textarea placeholder="Your Message…" required></textarea>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo">Lovely<span>Homes</span></div>
+                    <p>Your Home Away From Home. Stay Comfortably. Travel Conveniently.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#apartments">Apartments</a></li>
+                        <li><a href="#car-hire">Car Hire</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter">
+                    <h4>Stay Inspired</h4>
+                    <p style="font-weight:300;font-size:0.85rem;">Subscribe for exclusive offers and design inspiration.</p>
+                    <input type="email" placeholder="Your email" />
+                    <button class="btn btn-primary" onclick="alert('Subscribed!');"><i class="fas fa-envelope"></i> Subscribe</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Lovely Homes. All rights reserved.</span>
+                <span class="design-credit">Designed with ❤️ by The Helm</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING FAB ===== -->
+    <div class="fab" id="fab">
+        <div class="fab-options" id="fabOptions">
+            <a href="https://wa.me/254700000000" class="whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#booking" class="book" title="Book Now"><i class="fas fa-calendar-check"></i></a>
+            <a href="tel:+254700000000" class="call" title="Call"><i class="fas fa-phone-alt"></i></a>
+            <a href="https://maps.google.com" target="_blank" class="directions" title="Directions"><i class="fas fa-directions"></i></a>
+        </div>
+        <button class="fab-btn" id="fabToggle" aria-label="Quick actions">
+            <i class="fas fa-plus" id="fabIcon"></i>
+            <span class="badge">4</span>
+        </button>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js">
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+    </script>
+    <script>
+        // ========== DATA ==========
+        const apartments = [{
+            id: 1,
+            name: 'The Serene Studio',
+            price: 120,
+            rating: 4.9,
+            beds: 1,
+            baths: 1,
+            guests: 2,
+            wifi: true,
+            netflix: true,
+            kitchen: true,
+            images: [
+                'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1536376072262-0b31df6a1b70?w=600&h=400&fit=crop'
+            ]
+        }, {
+            id: 2,
+            name: 'The Executive Suite',
+            price: 180,
+            rating: 4.8,
+            beds: 1,
+            baths: 1,
+            guests: 2,
+            wifi: true,
+            netflix: true,
+            kitchen: true,
+            images: [
+                'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=600&h=400&fit=crop'
+            ]
+        }, {
+            id: 3,
+            name: 'The Family Apartment',
+            price: 220,
+            rating: 4.7,
+            beds: 2,
+            baths: 2,
+            guests: 4,
+            wifi: true,
+            netflix: true,
+            kitchen: true,
+            images: [
+                'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop',
+                'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop'
+            ]
+        }];
+
+        const cars = [
+            { name: 'Toyota RAV4', price: 65, type: 'SUV', trans: 'Auto', fuel: 'Petrol', seats: 5, luggage: 2,
+                img: 'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&h=400&fit=crop' },
+            { name: 'Mercedes C-Class', price: 95, type: 'Luxury', trans: 'Auto', fuel: 'Diesel', seats: 4, luggage: 2,
+                img: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&h=400&fit=crop' },
+            { name: 'Toyota Sienta', price: 50, type: 'Economy', trans: 'Auto', fuel: 'Petrol', seats: 7, luggage: 3,
+                img: 'https://images.unsplash.com/photo-1550355291-bbee04a92027?w=600&h=400&fit=crop' },
+            { name: 'Land Cruiser Prado', price: 120, type: 'SUV', trans: 'Auto', fuel: 'Diesel', seats: 7, luggage: 4,
+                img: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&h=400&fit=crop' },
+        ];
+
+        // ========== RENDER APARTMENTS ==========
+        function renderApartments() {
+            const grid = document.getElementById('apartmentGrid');
+            grid.innerHTML = apartments.map((apt, idx) => `
+            <div class="apartment-card" data-aos="fade-up" data-aos-delay="${idx * 80}">
+              <div class="image-slider">
+                <div class="swiper apt-swiper-${apt.id}">
+                  <div class="swiper-wrapper">
+                    ${apt.images.map(img => `<div class="swiper-slide"><img src="${img}" alt="${apt.name}" loading="lazy" /></div>`).join('')}
+                  </div>
+                  <div class="swiper-button-next"></div>
+                  <div class="swiper-button-prev"></div>
+                </div>
+                <button class="fav-btn" onclick="this.classList.toggle('liked')"><i class="far fa-heart"></i></button>
+              </div>
+              <div class="card-body">
+                <h3 class="name">${apt.name}</h3>
+                <div class="rating"><i class="fas fa-star"></i> ${apt.rating} <span>· ${apt.guests} guests</span></div>
+                <div class="price">$${apt.price} <small>/ night</small></div>
+                <div class="features">
+                  <span><i class="fas fa-bed"></i> ${apt.beds} bed</span>
+                  <span><i class="fas fa-bath"></i> ${apt.baths} bath</span>
+                  ${apt.wifi ? '<span><i class="fas fa-wifi"></i> WiFi</span>' : ''}
+                  ${apt.netflix ? '<span><i class="fas fa-tv"></i> Netflix</span>' : ''}
+                  ${apt.kitchen ? '<span><i class="fas fa-utensils"></i> Kitchen</span>' : ''}
+                </div>
+                <div class="card-actions">
+                  <a href="#booking" class="btn btn-primary">Book Now</a>
+                  <a href="#" class="btn btn-outline">View Details</a>
+                </div>
+              </div>
+            </div>
+          `).join('');
+
+            // Init apartment swipers
+            apartments.forEach(apt => {
+                new Swiper(`.apt-swiper-${apt.id}`, {
+                    slidesPerView: 1,
+                    loop: true,
+                    navigation: {
+                        nextEl: `.apt-swiper-${apt.id} .swiper-button-next`,
+                        prevEl: `.apt-swiper-${apt.id} .swiper-button-prev`,
+                    },
+                    autoplay: { delay: 4000, disableOnInteraction: false },
+                    speed: 600,
+                });
+            });
+        }
+
+        // ========== RENDER CARS ==========
+        function renderCars() {
+            const grid = document.getElementById('carGrid');
+            grid.innerHTML = cars.map((car, idx) => `
+            <div class="car-card" data-aos="fade-up" data-aos-delay="${idx * 80}">
+              <img src="${car.img}" alt="${car.name}" loading="lazy" />
+              <div class="car-body">
+                <h4>${car.name}</h4>
+                <div class="price">$${car.price} <small>/ day</small></div>
+                <div class="specs">
+                  <span><i class="fas fa-tag"></i> ${car.type}</span>
+                  <span><i class="fas fa-cog"></i> ${car.trans}</span>
+                  <span><i class="fas fa-gas-pump"></i> ${car.fuel}</span>
+                  <span><i class="fas fa-user"></i> ${car.seats} seats</span>
+                  <span><i class="fas fa-suitcase"></i> ${car.luggage} bags</span>
+                </div>
+                <a href="#booking" class="btn btn-primary"><i class="fas fa-car"></i> Book Vehicle</a>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        // ========== INIT ==========
+        document.addEventListener('DOMContentLoaded', function() {
+            // Loader
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 1200);
+
+            // AOS
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 60,
+                easing: 'ease-out-cubic',
+            });
+
+            // Hero Swiper
+            new Swiper('#heroSwiper', {
+                slidesPerView: 1,
+                loop: true,
+                autoplay: { delay: 5000, disableOnInteraction: false },
+                speed: 1200,
+                effect: 'fade',
+                fadeEffect: { crossFade: true },
+                allowTouchMove: true,
+                on: {
+                    slideChange: function() {
+                        // Zoom effect via scale
+                        const slides = this.slides;
+                        slides.forEach((el) => {
+                            const img = el.querySelector('img');
+                            if (img) {
+                                if (el.classList.contains('swiper-slide-active')) {
+                                    img.style.transform = 'scale(1.08)';
+                                } else {
+                                    img.style.transform = 'scale(1)';
+                                }
+                            }
+                        });
+                    }
+                }
+            });
+
+            // Reviews Swiper
+            new Swiper('#reviewsSwiper', {
+                slidesPerView: 1,
+                spaceBetween: 24,
+                loop: true,
+                autoplay: { delay: 4000, disableOnInteraction: false },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                breakpoints: {
+                    768: { slidesPerView: 2 },
+                    1024: { slidesPerView: 3 }
+                }
+            });
+
+            // Render apartments & cars
+            renderApartments();
+            renderCars();
+
+            // ========== NAV ==========
+            const navbar = document.getElementById('navbar');
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('navLinks');
+
+            window.addEventListener('scroll', () => {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+            });
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('open');
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('open');
+                });
+            });
+
+            // ========== BOOKING TABS ==========
+            const tabs = document.querySelectorAll('.booking-tab');
+            const aptForm = document.getElementById('bookingApartments');
+            const carForm = document.getElementById('bookingCarHire');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    if (tab.dataset.tab === 'apartments') {
+                        aptForm.classList.remove('hidden');
+                        carForm.classList.remove('active');
+                        carForm.classList.add('hidden');
+                    } else {
+                        aptForm.classList.add('hidden');
+                        carForm.classList.add('active');
+                        carForm.classList.remove('hidden');
+                    }
+                });
+            });
+
+            // ========== FAQ ==========
+            document.querySelectorAll('.faq-question').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const answer = btn.nextElementSibling;
+                    const icon = btn.querySelector('i');
+                    document.querySelectorAll('.faq-answer').forEach(a => {
+                        if (a !== answer) {
+                            a.classList.remove('open');
+                            a.previousElementSibling.querySelector('i').classList.remove('open');
+                        }
+                    });
+                    answer.classList.toggle('open');
+                    icon.classList.toggle('open');
+                });
+            });
+
+            // ========== FAB ==========
+            const fabToggle = document.getElementById('fabToggle');
+            const fabOptions = document.getElementById('fabOptions');
+            const fabIcon = document.getElementById('fabIcon');
+
+            fabToggle.addEventListener('click', () => {
+                fabOptions.classList.toggle('open');
+                fabIcon.classList.toggle('fa-plus');
+                fabIcon.classList.toggle('fa-times');
+            });
+
+            // Close fab on outside click
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('.fab')) {
+                    fabOptions.classList.remove('open');
+                    fabIcon.classList.add('fa-plus');
+                    fabIcon.classList.remove('fa-times');
+                }
+            });
+
+            // ========== CUSTOM CURSOR ==========
+            const cursor = document.getElementById('cursorDot');
+            if (window.innerWidth >= 1024) {
+                document.addEventListener('mousemove', (e) => {
+                    cursor.style.left = e.clientX + 'px';
+                    cursor.style.top = e.clientY + 'px';
+                });
+                document.querySelectorAll('a, button, .btn, .apartment-card, .car-card, .bundle-card, .amenity-card')
+                    .forEach(el => {
+                        el.addEventListener('mouseenter', () => cursor.classList.add('active'));
+                        el.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+                    });
+            }
+
+            // ========== GSAP SCROLL ANIMATIONS ==========
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Hero text reveal
+            gsap.from('.hero-content .tag', {
+                opacity: 0,
+                y: 30,
+                duration: 1.2,
+                delay: 0.4,
+                ease: 'power3.out'
+            });
+            gsap.from('.hero-content h1', {
+                opacity: 0,
+                y: 40,
+                duration: 1.4,
+                delay: 0.6,
+                ease: 'power3.out'
+            });
+            gsap.from('.hero-content p', {
+                opacity: 0,
+                y: 30,
+                duration: 1.2,
+                delay: 0.8,
+                ease: 'power3.out'
+            });
+            gsap.from('.hero-buttons .btn', {
+                opacity: 0,
+                y: 30,
+                stagger: 0.15,
+                duration: 1,
+                delay: 1,
+                ease: 'power3.out'
+            });
+
+            // Floating booking entrance
+            gsap.from('.floating-booking', {
+                opacity: 0,
+                y: 60,
+                duration: 1.2,
+                delay: 1.4,
+                ease: 'power3.out',
+                scrollTrigger: {
+                    trigger: '.floating-booking',
+                    start: 'top bottom-=100',
+                }
+            });
+
+            // Stats counter animation
+            document.querySelectorAll('.welcome-stats .stat h4').forEach(el => {
+                const target = parseInt(el.textContent);
+                if (target) {
+                    gsap.from(el, {
+                        textContent: 0,
+                        duration: 2,
+                        ease: 'power2.out',
+                        snap: { textContent: 1 },
+                        scrollTrigger: { trigger: el, start: 'top 90%' },
+                        onUpdate: function() {
+                            el.textContent = Math.round(this.targets()[0].textContent);
+                        }
+                    });
+                }
+            });
+
+            // ========== SMOOTH SCROLL (Lenis alternative with GSAP) ==========
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+
+            // ========== PARALLAX ON HERO ==========
+            window.addEventListener('scroll', () => {
+                const hero = document.querySelector('.hero');
+                const scrolled = window.scrollY;
+                if (scrolled < window.innerHeight) {
+                    hero.querySelector('.hero-content').style.transform =
+                        `translateY(${scrolled * 0.15}px)`;
+                    hero.querySelector('.hero-overlay').style.opacity =
+                        1 - (scrolled / window.innerHeight) * 0.3;
+                }
+            });
+
+            console.log('✨ Lovely Homes — Your Home Away From Home');
+        });
+    </script>
+</body>
+</html>
